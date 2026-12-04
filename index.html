@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DevDock — проекты, код и обсуждения сообщества разработчиков.">
+  <title>DevDock — сообщество разработчиков</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#/"><img src="/mark.svg" width="35" height="35" alt=""><span>DevDock<span class="brand-dot">.</span></span></a>
+      <form class="search" id="search-form" role="search">
+        <span data-icon="search"></span>
+        <input id="search" type="search" placeholder="Найти проект или автора…" aria-label="Поиск по публикациям" maxlength="100">
+        <kbd>/</kbd>
+      </form>
+      <div class="top-actions">
+        <button class="button ghost account" id="account" type="button"><span data-icon="user"></span><span>Войти</span></button>
+        <button class="button primary" type="button" data-action="new"><span data-icon="plus"></span><span class="publish-label">Опубликовать</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Навигация">
+      <div class="nav-group">
+        <p class="nav-caption">Обзор</p>
+        <nav id="navigation"></nav>
+      </div>
+      <div class="nav-group">
+        <p class="nav-caption">Категории</p>
+        <nav id="categories"></nav>
+      </div>
+      <div class="sidebar-bottom"><img src="/mark.svg" width="20" height="20" alt=""> DevDock</div>
+    </aside>
+    <main id="main">
+      <div id="view"><div class="loading" role="status">Загрузка ленты…</div></div>
+    </main>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div id="dialog-content"></div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
