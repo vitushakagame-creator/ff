@@ -344,6 +344,8 @@ async function dispatch(request, env) {
   return new Response(method === 'HEAD' ? null : assets[name], { headers: { ...noCache, 'Content-Type': types[name] } });
 }
 
+export { demos };
+
 export default {
   async fetch(request, env) {
     try {

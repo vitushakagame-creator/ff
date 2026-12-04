@@ -1,0 +1,11 @@
+/.data/
+/dist/
+/outputs/
+/.vercel/
+/.env
+/.env.*
+/node_modules/
+*.tgz
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
