@@ -157,7 +157,7 @@ function paintNav() {
     !pagesPreview && (state.user
       ? navLink(userPath(state.user.id), 'Мои публикации', 'clock', mode === 'user' && id === state.user.id)
       : `<a class="nav-link" href="#/mine">${icon('clock')}<span>Мои публикации</span></a>`)
-  ].join('');
+  ].filter(Boolean).join('');
   $('#categories').innerHTML = categories.map(([name, symbol]) => navLink(feedPath('project', name), name, symbol, !mode && category === name)).join('');
   $('#account').innerHTML = state.user
     ? avatar(state.user) + `<span>${escape(state.user.nick)}</span>`
